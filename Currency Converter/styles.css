@@ -1,0 +1,40 @@
+body {
+    display: flex;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to left, rgba(195, 0, 0, 0), rgb(188, 131, 226));
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    justify-content: center;
+}
+
+#form {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 300px;
+    text-align: center;
+}
+
+#amount,
+#fromCurrency1,
+#toCurrency2,
+#btn {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0px;
+}
+
+#btn {
+    background: #2ebf91;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#result {
+    margin-top: 15px;
+    font-size: 18px;
+}
